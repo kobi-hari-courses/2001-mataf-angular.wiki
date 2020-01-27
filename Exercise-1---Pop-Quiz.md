@@ -1,4 +1,4 @@
-# Exercise 1
+# Exercise 1 - Pup Quiz
 ## Description
 Write an angular application that presents a multiple choice question. The application should present a question (for example, 'how much is 6 * 7') and 4 possible answers. The user should select an answer and then get an indication that tells if the answer is correct.
 
