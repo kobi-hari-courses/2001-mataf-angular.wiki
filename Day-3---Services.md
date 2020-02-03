@@ -20,6 +20,15 @@
 * We saw how to define a provider that used another class instead of the requested class
 * Finally, we saw how to define a service as Injectable so it can also consume dependencies
 
+### Introduction to Promises and Async Development
+* We defined a promise as an object that tells us if an action that takes time has completed, and what is the result
+* We saw that we can not "pull" that information, but rather have to use the `.then` and `.catch` methods and provide callbacks that will be called when the promise completes
+* We saw how to create a promise using the `Promise Constructor`.
+* We understood what `async` and `await` keywords do and how do they affect the compilation
+* We understood that the `.then` method, and the `async` keywords, also create promises, out of other promises
+* We saw how to ue `Promise.resolve` to create a promise that is already completed when it is created
+* We saw how to use `Promise.all` to group promises together and wrap them in a single promise that returns all the results from all the promises
+
 
 
 ### Homework
