@@ -42,9 +42,26 @@
 
 ### Exercise 3 - Movies Browser - Part 2 - Reactive
 * See the details of the exercise here: [Exercise 3 - Movies Browser Reactive](https://github.com/kobi2294/Mataf/wiki/Exercise-3---Movies-Browser---Reactive)
-* See the solution here: [movies-browser-ex3]()
+* See the solution here: [rx-movie-browser-ex3](https://github.com/kobi2294/Mataf/tree/master/Day%2004/rx-movie-browser-ex3)
 
 ### Introduction to Http in Angular
+* We discussed internet protocols: IP, TCP, UDP, HTTP, FTP
+* We talked about the structure of Http Request - Verb, URL, Header, Body
+* We talked about the various types of verbs: 
+    * `GET` to query a single or a list of objects
+    * `POST` to add a new object
+    * `PUT` to update an entire existing object
+    * `DELETE` to delete an existing object or list of objects
+    * `PATCH` to modify a part of an existing object (several fields only)
+* We saw how to use **Postman** To test web APIs
+* We used `HttpClientModule` to provide our services with the `HttpClient` service
+* We used the `HttpClient` Service to create web requests to an online api called [TV Maze](https://www.tvmaze.com/api)
+* We saw that the `HttpClient` methods all return Observables
+    * Which means that no request happens until we subscribe
+    * Which also means that if we subscribe 3 times, we run the request 3 times...
+* We saw that it is preferable to use the `toPromise` operator, to convert the observable to promise.
+* We saw that the `async pipe` also works with promises...
+* We saw how to use sites like [QuickType](https://app.quicktype.io/) to automatically generate model for json data
 
 ### Next week, we will
 * Introduce the Router - a tool used to navigate between pages in an angular application
