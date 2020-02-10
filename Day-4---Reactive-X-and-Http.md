@@ -5,6 +5,8 @@
 | [pure-reactive-app](https://github.com/kobi2294/Mataf/tree/master/Day%2004/pure-reactive-app) | Demonstrates stateful services and async pipe |
 | [fun-with-rxjs-operators](https://github.com/kobi2294/Mataf/tree/master/Day%2004/fun-with-rxjs-operators) | Demonstrates the simple operators of RxJS |
 | [reactive-colors](https://github.com/kobi2294/Mataf/tree/master/Day%2004/reactive-colors) | Demonstrates asynchronous operators on real life example |
+| [rx-movie-browser-ex3]() | Solution for class ex 3, also demonstrating material icons and css variables |
+| [http-tv-maze](https://github.com/kobi2294/Mataf/tree/master/Day%2004/http-tv-maze) | Demonstrates how to use `HttpClient` to access web restful apis |
 
 ### Pure Reactive Apps using `BehaviorSubjects` and `Async pipe`
 * We have reviewed the topics we introduced last week: `Observable`, `Subject` and `BehaviorSubject`
