@@ -22,6 +22,17 @@
     * [ReactiveX docs](http://reactivex.io/)
     * [RxJS docs](https://rxjs-dev.firebaseapp.com/)
     * [Rx Marbles](https://rxmarbles.com/)
+* We covered some simple operators
+    * [map](https://rxjs-dev.firebaseapp.com/api/operators/map)
+    * [from](https://rxjs-dev.firebaseapp.com/api/index/function/from)
+    * [interval](https://rxjs-dev.firebaseapp.com/api/index/function/interval)
+    * [filter](https://rxjs-dev.firebaseapp.com/api/operators/filter)
+    * [take](https://rxjs-dev.firebaseapp.com/api/operators/take)
+    * [takeLast](https://rxjs-dev.firebaseapp.com/api/operators/takeLast)
+    * [skip](https://rxjs-dev.firebaseapp.com/api/operators/skip)
+    * [skipLast](https://rxjs-dev.firebaseapp.com/api/operators/skipLast)
+    * [merge](https://rxjs-dev.firebaseapp.com/api/index/function/merge)
+
 
 ### Exercise 3 - Movies Browser - Part 2 - Reactive
 * See the details of the exercise here: [Exercise 3 - Movies Browser Reactive](https://github.com/kobi2294/Mataf/wiki/Exercise-3---Movies-Browser---Reactive)
