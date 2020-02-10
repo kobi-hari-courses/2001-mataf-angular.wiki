@@ -32,12 +32,16 @@
     * [skip](https://rxjs-dev.firebaseapp.com/api/operators/skip)
     * [skipLast](https://rxjs-dev.firebaseapp.com/api/operators/skipLast)
     * [merge](https://rxjs-dev.firebaseapp.com/api/index/function/merge)
-
+* We created an example that uses observable to convert user search keyword into a list of matching results (Colors)
+* We Understood that the `map` operator cannot be used when we apply an asyncronous function on each event because it creates an Observable of Promises
+* We saw how to use `mergeMap` and `SwitchMap` as asynchronous alternative for map when using async projections
+* We understood the difference between [mergeMap](https://rxjs-dev.firebaseapp.com/api/operators/mergeMap) and [switchMap](https://rxjs-dev.firebaseapp.com/api/operators/switchMap)
 
 ### Exercise 3 - Movies Browser - Part 2 - Reactive
 * See the details of the exercise here: [Exercise 3 - Movies Browser Reactive](https://github.com/kobi2294/Mataf/wiki/Exercise-3---Movies-Browser---Reactive)
 * See the solution here: [movies-browser-ex3]()
 
+### Introduction to Http in Angular
 
 ### Next week, we will
 * Introduce the Router - a tool used to navigate between pages in an angular application
