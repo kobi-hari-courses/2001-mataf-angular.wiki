@@ -4,7 +4,25 @@
 | --- | --- |
 
 ### Pure Reactive Apps using `BehaviorSubjects` and `Async pipe`
+* We have reviewed the topics we introduced last week: `Observable`, `Subject` and `BehaviorSubject`
+* We developed a new application with a service that holds a counter
+* We saw how to use a behavior subject to broadcast the value of the counter
+* We saw how to "hide the writeable" part of the `BehaviorSubject` by using the `asObservable` method to create a proxy observable
+* We created an editor component and used the service to increment and decrement the counter
+* We created a presenter component to present the counter. 
+    * We have subscribed to the observable and updates a local field
+    * We usec simple binding to present the value
+* We understood that using subscribe without unsubscribing creates memory leaks and performance hits, and saw how to unsubscribe from an observable
+* We saw how to use `|async` in the html templates so we can bind directly to the `Observable` and avoid having to use `subscribe` and `unsubscribe`
+
 ### Introduction to `RxJS` operators
+* We talked about the concept of operators in math, strings and arrays
+* We understood that RxJS operators create observables. 
+* We saw 3 documentation web sites that serve as reference guide for reactive operators
+    * [ReactiveX docs](http://reactivex.io/)
+    * [RxJS docs](https://rxjs-dev.firebaseapp.com/)
+    * [Rx Marbles](https://rxmarbles.com/)
+
 ### Exercise 3 - Movies Browser - Part 2 - Reactive
 * See the details of the exercise here: [Exercise 3 - Movies Browser Reactive](https://github.com/kobi2294/Mataf/wiki/Exercise-3---Movies-Browser---Reactive)
 * See the solution here: [movies-browser-ex3]()
