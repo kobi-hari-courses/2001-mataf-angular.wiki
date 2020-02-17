@@ -16,4 +16,11 @@
 * We saw how to pass parameters to a routed component
 * We saw how to use RxJS to create a component that responds to parameters change
 * We saw how to create a guard that communicates with the authentication service to prevent entering a page without login in first
+* We saw how to make the guard and authentication service, play together to allow redirecting to the desired page after login
+
+### Class Exercise 4 - Songs and Lyrics
+* See details of exercise here: [Exercise 4 - Songs and Lyrics Browser](https://github.com/kobi2294/Course-012020-Mataf-Angular/wiki/Exercise-4-Routing)
+* See solution here: [lyrics-ex4](https://github.com/kobi2294/Course-012020-Mataf-Angular/tree/master/Day%2005/lyrics-ex4)
+
+
 
