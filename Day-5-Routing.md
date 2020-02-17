@@ -22,5 +22,15 @@
 * See details of exercise here: [Exercise 4 - Songs and Lyrics Browser](https://github.com/kobi2294/Course-012020-Mataf-Angular/wiki/Exercise-4-Routing)
 * See solution here: [lyrics-ex4](https://github.com/kobi2294/Course-012020-Mataf-Angular/tree/master/Day%2005/lyrics-ex4)
 
-
+### Homework
+* Continue the **Pop Quiz** application. Now let's add a router
+    - Add a router. The router will control the main area - that shows the current question or the **done** message. 
+    - The supported addresses are: 
+        - `question/:id` - to show question number `id`
+        - `done` - to show the `quiz-done` component
+    - Now we do not have to have a big `*ngIf` in the app component to control which component is presented in the main area
+    - However, in our application, the user can not just navigate freely. At any specific time, there is only one legal route. For example, When the user finished answering question 2, the only legal path is `question/3`, and when he has completed answering all the questions, the only legal path is `done`. 
+    - Add to the service that controls the quiz, a method that returns the current legal path according to the current state - as an `Observable<string>`
+    - Make sure the service automatically routes to the correct path any time the only legal route changes.
+    - Add a guard that does not allow the user to enter any other url, and if the user tries, redirects to the currect route
 
