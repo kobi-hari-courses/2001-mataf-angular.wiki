@@ -34,3 +34,6 @@
     - Make sure the service automatically routes to the correct path any time the only legal route changes.
     - Add a guard that does not allow the user to enter any other url, and if the user tries, redirects to the currect route
 
+### Next week, we will...
+* Learn about reactive forms - and how to get and validate user input
+* Learn about custom directives and how to write them ourselves
