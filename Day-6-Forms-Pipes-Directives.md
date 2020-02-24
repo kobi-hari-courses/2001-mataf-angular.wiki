@@ -19,3 +19,19 @@
 * We have seen how to create a nested array using `FormArray`
 * We have seen how to create custom validators and custom async validators
 
+### Introduction to Pipes
+* We talked about what is a pipe and how it is used to affect binding results
+* We saw the `date` pipe and how to use it and pass parameters to it
+* We saw how to create custom pipes
+* We talked about **pure** pipes and what is special about them when it comes to performance
+
+### Introcution to Element Directives
+* We talked about what is a directive and how it works internaly
+* We talked about `ElementRef` and how to pass it to the directive and use it to change the properties of the host
+* We talked about the Renderer and why it is needed
+* We talked about how to use `HostBinding` to affect the host properties
+* We talked about `HostListerner` and how to use it to register to host events
+* We talked about how to pass event data to `HostListener` functions
+* We talked about how to pass inputs to the directives
+* We talked about how to use the shortcut syntax for inputs that have the same name as the directive
+* We talked about the `selector` property and the fact that we can use any CSS selector to select the directive
