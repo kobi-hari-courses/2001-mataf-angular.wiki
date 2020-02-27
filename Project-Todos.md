@@ -4,12 +4,14 @@ In this project we will write an application that allows the user to arrange his
 
 ## Goals
 In this project we will practice all the topics we have learned. Specifically:
-* Working with statefull services
+* Working with models and statefull services
 * Using the router to navigate between pages
-* Using Forms to edit objects
-* Some advanced CSS layout
-* Structuring our application into modules
+* Using router guards
+* Using core, routing modules to better structure our application
+* Using Reactive Forms and validation to edit objects
+* Using Some advanced CSS layout
 * Building Components to consume the services
+* Using `@Input` and `@Output` in components 
 
 ## Steps
 ### Step 1 - Data Models
