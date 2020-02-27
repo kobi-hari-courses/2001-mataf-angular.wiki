@@ -33,7 +33,7 @@ In this step we will create a state service which will hold all the data in the 
         - `AddTodoItem(listId, caption): Promise<number>` - adds a new TodoItem and returns the id of the newly created item
         - `MarkAsCompleted(itemId): Promise<void>` - modifies the item so that it is marked as completed
         - `DeleteList(listId): Promise<void>` - Removes the `TodoList` and all `TodoItems` that belond to it
-    - ** Bonus ** - Maintain immutable data - so instead of modifying the data, generate a copy of it with the proper change
+    - **Bonus** - Maintain immutable data - so instead of modifying the data, generate a copy of it with the proper change
 
 ### Step 3 - Main App layout and routing
 In this step we will create the main application layout and navigation. We will create all the components, and configure the router. We will also create a navigation toolbar and draw the main layout of the application.
@@ -62,7 +62,7 @@ In this step we will implement the edit list view. This view is actually used fo
 - Present a "Save" button that is only enabled when the form is enabled
 - Present a red border around each field that is invalid
 - The colors should be picked from a list using a `<select>`
-- ** Bonus ** present the color names in the list, using the actual color.
+- **Bonus** present the color names in the list, using the actual color.
 - Finally implement the save action so that:
     - It only runs if the form is valid
     - It decides if to call `addList` or `UpdateList` according to the id. 
