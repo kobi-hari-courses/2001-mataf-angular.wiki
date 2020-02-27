@@ -32,6 +32,7 @@ In this step we will create a state service which will hold all the data in the 
         - `ModifyList(list: TodoList): Promise<void>` - modifies the information of the list 
         - `AddTodoItem(listId, caption): Promise<number>` - adds a new TodoItem and returns the id of the newly created item
         - `MarkAsCompleted(itemId): Promise<void>` - modifies the item so that it is marked as completed
+        - `DeleteList(listId): Promise<void>` - Removes the `TodoList` and all `TodoItems` that belond to it
     - ** Bonus ** - Maintain immutable data - so instead of modifying the data, generate a copy of it with the proper change
 
 ### Step 3 - Main App layout and routing
@@ -65,19 +66,49 @@ In this step we will implement the edit list view. This view is actually used fo
 - Finally implement the save action so that:
     - It only runs if the form is valid
     - It decides if to call `addList` or `UpdateList` according to the id. 
-    - 
-
 ### Step 5 - Lists Page
+In this step we will implement the lists page, that shows when the route is /lists. It will allow the user to navigate to a specific list, or to create a new one
     - Show all the `TodoList` items. 
     - Present each list using it's caption and color 
-    - Allow the user to click on it to navigate to the /list/:id
-    - Create a Guard, that if there are no lists to present, automatically navigates to /list/-1/edit
+    - Allow the user to click on it to navigate to the /lists/:id
+    - Add a "Add new List" button. Clicking it navigates to /lists/-1/edit
+    - Create a Guard, that if there are no lists to present, automatically navigates to /lists/-1/edit
 
 ### Step 6 - View List page
-    - Get the list id from the url 
-    - Use operators to create an observable of TodoList
-    - Use operators to create another observable of `TodoItem[]`s that belong to the list
-    - Present the caption, description, image
-    - The caption should be in the color of the list
-    - Present all the items
-    - Show an `<input type="text">` element under the list of items. This time, do not use reactive forms.
+In this step we will present the list viewer page. It will present all the list metadata along with all the items in the list. It will present both completed and uncompleted items but will have a different presentation according to their status. It will also allow the user to mark an item as completed if it is not already so.
+- Get the list id from the url 
+- Use operators to create an observable of TodoList
+- Use operators to create another observable of `TodoItem[]`s that belong to the list
+- Present the caption, description, image
+- The caption should be in the color of the list
+- Add a todo-item-presenter component
+    - It will get 2 inputs: `caption`, `isCompleted`
+    - Present the caption.
+    - If the item is completed, draw a check mark next to it, draw a line (strike through) through the text, and make the text a bit transparent
+    - If the item is not completed, present an empty square next to it.
+    - Declate A `completed` event, when the user clicks the square, trigger the event.
+- Back to the list view component, use the `todo-item-presenter` component to the present the list of todo items. 
+- Handle the `completed` event by calling the markAsCompleted method on the state service
+
+### Step 7 - Adding a new Item
+In this step we will continue with the list view page, and allow the user to add new items in this page. 
+
+- Show an `<input type="text">` element under the list of items.
+- Create a `FormControl` in the view model and bind the input box to it.
+- Add validation so that the Form control is valid if it contains at least 10 characters and 3 words.
+- Add a `+` button next to the input. The button should only be enabled when the form control is valid
+- When the user clicks the button, Add new item to the list with the text as caption, **and reset the form control**
+
+### Step 8 - Allow deleting the list
+In this step we will allow the user to delete the entire list
+- Show a `Delete List` button
+- When the user clicks it, Show under it a message asking: Are you sure you want to delete it?
+- Next to the message show two buttons. "Yes I am sure" in red and "Cancel" in green
+- If the user clicks yes, delete the list and navigate to `/home`, otherwise just remove the message and the buttons
+
+### Step 9 - Items view
+In this step, we will present the user with a list of uncompleted todo items from all lists. We will again use the todo-item-presenter
+- Get an observable of all uncompleted todo items from the service
+- Presnet them using the `todo-item-presenter` you already implemented
+- Handle the `completed` event
+- If the list becomes empty - present a message "You do not have any uncompleted todo items"
